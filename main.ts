@@ -175,3 +175,13 @@ function refusalReport(dir: string, root: 'game' | 'app', caps: DossierCaps, err
     `(buildDossier stopped at the first it met: ${err.message})`,
   ].join('\n');
 }
+
+// Ashen Banner — Tactics of the Ninth Ford.
+// A small turn-based tactics skirmish: five named heroes hold the river
+// crossing against Captain Varg and his raiders. Terrain matters here —
+// the bridge is a choke point, pinewood breaks sight lines, high ground
+// rewards the patient, and the watchtower watches everything.
+// Entrypoint note: the dossier this module emits is the entry's own
+// summary of the battle, generated at runtime from the game data.
+export const ashenBannerEntrypointNote =
+  "Hold the ford, mind the high ground, and never leave the shaman standing.";
